@@ -1,0 +1,5 @@
+Requires Python 3 for Windows and internet. Extract the entire ZIP.
+Run SEARCH_PHOTOS.bat. It checks existing URLs and searches Wikimedia Commons for missing or failed images. It saves progress in photo_review.csv; rerun to retry errors. This can take many minutes or longer.
+Open photo_review.csv in Excel. Review candidate source links for dish accuracy, photographic content and licensing. Enter yes in approved for at most one candidate per recipe. Save as CSV UTF-8 and close Excel.
+Run APPLY_PHOTOS.bat. Open index-v1.5.html in Chrome. Keep the photos folder alongside it. Original index.html is unchanged. photo_credits.json records source and license links; retain it when distributing.
+Search results are not verified matches. Existing working URLs remain remote. No candidate or failed downloads remain unresolved. No API key needed. If py is unavailable install Python from python.org or run python retrieve_photos.py search/apply from a terminal.
