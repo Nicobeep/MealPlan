@@ -99,6 +99,8 @@ function photo(r,thumb=false){
 function credit(r){
   const image=r.image
   if(!image?.url)return ''
+  if(image.publisher)return `<p class="muted">Photo · <a href="${esc(image.source)}" target="_blank" rel="noopener noreferrer">${esc(image.publisher)}</a></p>`
+  if(image.licenseUrl)return `<p class="muted"><a href="${esc(image.source)}" target="_blank" rel="noopener noreferrer">Photo</a> · ${esc(image.author)} · <a href="${esc(image.licenseUrl)}" target="_blank" rel="noopener noreferrer">${esc(image.license)}</a></p>`
   return `<p class="muted"><a href="${esc(image.source||image.url)}" target="_blank" rel="noopener noreferrer">Photo</a> · ${esc(image.author||'Wikimedia Commons')} ${esc(image.license||'')}</p>`
 }
 const cravings={
@@ -325,7 +327,7 @@ function render(stay=false,promote=false){
   else if(page==='Settings')actions=action('Done','go(previous)','green')
   else if(page==='Pantry')actions=action(ic('plus')+'Add','editor()','soft')
   else if(page==='Today')actions=action('Done',"go('Groceries')",'green')
-  $('header').innerHTML=heading+'<div class="row">'+actions+'</div>'
+  $('header').innerHTML='<div class="brand">mealplan.</div><div class="screen-heading">'+heading+'<div class="row">'+actions+'</div></div>'
   if(cooking)main.innerHTML=cookingView()
   else if(detail!==null)main.innerHTML=recipe()
   else if(page==='Discover')discover(promote)

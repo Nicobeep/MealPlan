@@ -126,3 +126,16 @@ output{white-space:normal;width:max-content;max-width:92%;max-height:35%;overflo
 @container(max-height:790px){.deck{grid-template-rows:clamp(318px,calc(100cqh - 285px - env(safe-area-inset-top) - env(safe-area-inset-bottom)),506px)}}
 @container(max-height:630px){.deck{grid-template-rows:auto}.deck .hero{height:130px;flex:auto}}
 @container(max-width:357px){header{padding-inline:12px 6px}header .row{gap:0}.copy h2{font-size:1.28rem}.stats span{gap:2px}.stats svg{width:15px}}
+
+/* Text-only wordmark above the existing title and controls */
+header{display:block;padding-top:calc(12px + env(safe-area-inset-top));padding-bottom:6px}
+.brand{color:#204e38;font-size:1.75rem;font-weight:750;line-height:1.2;letter-spacing:-1.55px}
+.screen-heading{display:flex;align-items:center;justify-content:space-between;margin-top:5px;gap:5px}
+.deck{grid-template-rows:clamp(305px,calc(100cqh - 359px - env(safe-area-inset-top) - env(safe-area-inset-bottom)),556px)}
+@container (max-height:790px){
+ header{padding-top:calc(7px + env(safe-area-inset-top));padding-bottom:3px}
+ .brand{font-size:1.5rem}
+ .screen-heading{margin-top:0}
+ .deck{grid-template-rows:clamp(290px,calc(100cqh - 312px - env(safe-area-inset-top) - env(safe-area-inset-bottom)),490px)}
+}
+@container(max-height:630px){.deck{grid-template-rows:auto}.deck .hero{height:115px}}

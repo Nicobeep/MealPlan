@@ -1,16 +1,699 @@
 {
+  "0": {
+    "url": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/teriyaki_salmon.jpg",
+    "source": "https://www.snapcalorie.com/learn/foods/teriyaki_salmon.html",
+    "publisher": "snapcalorie.com"
+  },
   "1": {
-    "url": "photos/1.jpg",
-    "author": "Johnnybam",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:White_Rice_with_Egg_and_Tomato_Sauce.jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "url": "https://images.food52.com/oVOCFDdcbjGAHvGmf2IqzWvQJgo%3D/1000x1000/17921b43-3455-4e0b-8d57-ca07f510bbb0--2019-0806_juns-tomato-eggs_3x2_bobbi-lin_3705.jpg",
+    "source": "https://food52.com/recipes/81743-tomatoes-eggs",
+    "publisher": "food52.com",
+    "previousAsset": {
+      "url": "photos/1.jpg",
+      "author": "Johnnybam",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:White_Rice_with_Egg_and_Tomato_Sauce.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "2": {
+    "url": "photos/2.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kao_Rad_Pad_Kra-pao_with_chicken_and_fried_egg_-_Unithai_2025-07-30.jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Kao_Rad_Pad_Kra-pao_with_chicken_and_fried_egg_-_Unithai_2025-07-30.jpg/960px-Kao_Rad_Pad_Kra-pao_with_chicken_and_fried_egg_-_Unithai_2025-07-30.jpg"
   },
   "3": {
-    "url": "photos/3.jpg",
-    "author": "megan from new york",
+    "url": "https://recettox.com/cdn-cgi/image/fit%3Dcontain%2Cwidth%3D768%2Cquality%3D80%2Cformat%3Dauto/assets/images/1758801690895-zg1djobf.jpg",
+    "source": "https://recettox.com/recipes/pates-champignons-caramelises-minuit",
+    "publisher": "recettox.com",
+    "previousAsset": {
+      "url": "photos/3.jpg",
+      "author": "megan from new york",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Veggie_pasta_bento_(3948839857)_(cropped).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "4": {
+    "url": "https://leckorio.com/assets/images/1749110278528-y6nfxq88.webp",
+    "source": "https://leckorio.com/recipes/griechische-haehnchen-bowls",
+    "publisher": "leckorio.com"
+  },
+  "5": {
+    "url": "photos/5.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dol_sot_bibimbap_with_white_rice_-_Bibimbap_Soho_2025-09-18.jpg",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Dol_sot_bibimbap_with_white_rice_-_Bibimbap_Soho_2025-09-18.jpg/960px-Dol_sot_bibimbap_with_white_rice_-_Bibimbap_Soho_2025-09-18.jpg"
+  },
+  "6": {
+    "url": "https://teresasrecipes.com/images/597d5166-5a2c-4158-b6d2-2e35d4c43055.jpg",
+    "source": "https://teresasrecipes.com/recipe/tacos-de-pollo-asado",
+    "publisher": "teresasrecipes.com"
+  },
+  "7": {
+    "url": "photos/7.jpg",
+    "author": "Seena.ge",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chana_masala_gravy.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Chana_masala_gravy.JPG/960px-Chana_masala_gravy.JPG"
+  },
+  "8": {
+    "url": "https://i.cosmo.com.ua/images/publications_sq/13950/copyfile/1200x1200/ne-tilky-omlet-shcho-pryhotuvaty-z-yayets-na-snidanok-880899.jpg",
+    "source": "https://www.cosmo.com.ua/lifestyle/food/ne-tilky-omlet-shcho-pryhotuvaty-z-yayets-na-snidanok/",
+    "publisher": "cosmo.com.ua"
+  },
+  "9": {
+    "author": "Jzest",
+    "source": "https://commons.wikimedia.org/wiki/File:Lurou_fan%28Taiwanese_cuisine%29.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "url": "photos/9.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Lurou_fan%28Taiwanese_cuisine%29.jpg/960px-Lurou_fan%28Taiwanese_cuisine%29.jpg"
+  },
+  "10": {
+    "url": "https://p2.trrsf.com/image/fget/cf/774/0/images.terra.com/2026/09/23/698607201-yogurt-bowl-with-fruit-on.jpeg",
+    "source": "https://www.terra.com.br/vida-e-estilo/frutas-vermelhas-aveia-e-iogurte-grego-em-camadas-esse-cafe-da-manha-fica-pronto-em-10-minutos-e-entrega-16-gramas-de-proteina-e-6-gramas-de-fibras-por-porcao%2Cab8bbc30ff47c28f089fbf559374de51unyc6nsj.html",
+    "publisher": "terra.com.br"
+  },
+  "11": {
+    "url": "https://cdn-i.vtcnews.vn/resize/th/upload/2025/06/07/bi-quyet-rang-com-ngon-10363417.jpg",
+    "source": "https://vtcnews.vn/6-meo-rang-com-ngon-do-cac-dau-bep-chia-se-ar947543.html",
+    "publisher": "vtcnews.vn"
+  },
+  "12": {
+    "author": "Ocdp",
+    "source": "https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "photos/12.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Oyakodon_003.jpg/960px-Oyakodon_003.jpg"
+  },
+  "13": {
+    "url": "https://www.infox.ru/photo/4b1/ec4/4b1ec4bd564a1df1c7799ac4620ad6a7usefull-20260913-b02-prawn-rice-02cd468a-4b1ec4bd564a1df1c7799ac4620ad6a7.jpg",
+    "source": "https://www.infox.ru/usefull/311/387140-ris-s-krevetkami-i-cesnokom-soedinajte-uze-gotovye-osnovy",
+    "publisher": "infox.ru"
+  },
+  "14": {
+    "author": "ZhengZhou",
+    "source": "https://commons.wikimedia.org/wiki/File:Chen_Mapo_Tofu.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "photos/14.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Chen_Mapo_Tofu.jpg/960px-Chen_Mapo_Tofu.jpg"
+  },
+  "15": {
+    "author": "Sharon Ang",
+    "source": "https://commons.wikimedia.org/wiki/File:Kimchi_fried_rice.jpg",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "url": "photos/15.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Kimchi_fried_rice.jpg/960px-Kimchi_fried_rice.jpg"
+  },
+  "16": {
+    "url": "https://s3.us-east-2.amazonaws.com/pfimg1/013/54/5f/545ffd583fac77af2b6dc238c2d6dc5e_1280m.jpg",
+    "source": "https://www.punchfork.com/recipe/Lebanese-Lentil-Soup-Shorbat-Adas-Sinful-Kitchen",
+    "publisher": "punchfork.com"
+  },
+  "17": {
+    "url": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/capri_sandwich.jpg",
+    "source": "https://www.snapcalorie.com/nutrition/capri_sandwich_nutrition.html",
+    "publisher": "snapcalorie.com"
+  },
+  "18": {
+    "url": "https://gniazdo-smaku.pl/uploads/blogfoto/large_6981b3279f9cc_02d9.webp",
+    "source": "https://gniazdo-smaku.pl/artykuly/946-wietnamska-salatka-bun-kompletny-przewodnik-i-sprawdzony-przepis-na-domowe-danie-pelne-smaku-i-swiezosci",
+    "publisher": "gniazdo-smaku.pl"
+  },
+  "19": {
+    "url": "https://savouryflavor.com/assets/images/1758510592260-yksfyyar.webp",
+    "source": "https://savouryflavor.com/recipes/black-bean-quesadilla",
+    "publisher": "savouryflavor.com"
+  },
+  "20": {
+    "url": "https://frumvintxhwwdlxdneim.supabase.co/storage/v1/object/public/article_images/04911b65-66b5-4ffa-b52b-df73e56f2853/kAXRGhFz3UgPWXAS.jpeg",
+    "source": "https://cookcleanrepeat.com/15-make-ahead-vegetarian-meals-for-stress-free-dinner-planning/",
+    "publisher": "cookcleanrepeat.com"
+  },
+  "21": {
+    "url": "https://chefcuisto.com/files/2017/05/gruau-bananes-beurre-arachides-768x611.jpg",
+    "source": "https://chefcuisto.com/recette/gruau-aux-bananes-et-beurre-darachides/",
+    "publisher": "chefcuisto.com"
+  },
+  "22": {
+    "author": "Archon6812",
+    "source": "https://commons.wikimedia.org/wiki/File:Sanbeiji.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "photos/22.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Sanbeiji.jpg/960px-Sanbeiji.jpg"
+  },
+  "23": {
+    "author": "Calliopejen1",
+    "source": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "photos/23.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shakshuka_by_Calliopejen1.jpg/960px-Shakshuka_by_Calliopejen1.jpg"
+  },
+  "32": {
+    "url": "https://www.toa-kn.com/cdn/shop/t/2/assets/toa-recipe-tom-yum-goong.jpg",
+    "source": "https://www.toa-kn.com/blogs/news/tom-yum-goong-rezeptidee",
+    "publisher": "toa-kn.com"
+  },
+  "59": {
+    "url": "https://delishably.com/.image/c_fill%2Cw_1200%2Ch_900%2Cg_faces%3Acenter/MTg6MDAwMDAwMDAwMDU3NDAw/german-beef-rouladen-gravy_hero_landscape.jpg",
+    "source": "https://delishably.com/recipes/german-beef-rouladen-gravy",
+    "publisher": "delishably.com"
+  },
+  "110": {
+    "author": "jules / stonesoup",
+    "source": "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg",
     "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Veggie_pasta_bento_(3948839857)_(cropped).jpg",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "photos/110.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Lasagne_-_stonesoup.jpg/960px-Lasagne_-_stonesoup.jpg"
+  },
+  "124": {
+    "url": "https://media-cdn2.greatbritishchefs.com/media/ghrh40zw/img75687.whqc_1426x713q80.jpg",
+    "source": "https://www.greatbritishchefs.com/recipes/misir-wot-recipe",
+    "publisher": "greatbritishchefs.com"
+  },
+  "159": {
+    "url": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/gravlax_by_nigella_lawson.jpg",
+    "source": "https://www.snapcalorie.com/recipes/gravlax_by_nigella_lawson.html",
+    "publisher": "snapcalorie.com"
+  },
+  "191": {
+    "author": "JIP",
+    "source": "https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "photos/191.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Grey_peas_at_restaurant_Milda_in_Riga.jpg/960px-Grey_peas_at_restaurant_Milda_in_Riga.jpg"
+  },
+  "192": {
+    "author": "Krists Luhaers",
+    "source": "https://commons.wikimedia.org/wiki/File:Rupjmaizes_k%C4%81rtojums.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "url": "photos/192.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Rupjmaizes_k%C4%81rtojums.jpg/960px-Rupjmaizes_k%C4%81rtojums.jpg"
+  },
+  "196": {
+    "url": "https://tkpe6wrwxmgsladx.public.blob.vercel-storage.com/recipes/machanka-with-pancakes.jpg",
+    "source": "https://world.food/recipes/belarus/machanka-with-pancakes",
+    "publisher": "world.food"
+  },
+  "213": {
+    "url": "https://www.edeka.de/uploads/rezepte/rez_edeka-plokkfiskur-rezept-i-p.jpg",
+    "source": "https://www.edeka.de/rezeptwelt/rezepte/plokkfiskur/",
+    "publisher": "edeka.de"
+  },
+  "239": {
+    "url": "https://www.sumac.ae/cdn/shop/files/Omani-Shuwa.jpg?v=1724262276",
+    "source": "https://www.sumac.ae/products/omani-lamb-roast-shuwa-express?srsltid=AfmBOopLSFzYIlEVdYf5gjA60K-ZeC__4kAJC2JlzunibypL3L50MoLR",
+    "publisher": "sumac.ae"
+  },
+  "240": {
+    "url": "https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/r/32/98/1e/c8/caption.jpg",
+    "source": "https://www.tripadvisor.com/AttractionProductReview-g298417-d34267647-Omani_Charcoal_Grilled_Mashakik_Dinner_Under_the_Stars-Nizwa_Ad_Dakhiliyah_Governo.html",
+    "publisher": "tripadvisor.com"
+  },
+  "241": {
+    "url": "https://i0.wp.com/travelandmunchies.com/wp-content/uploads/2022/12/IMG_6002-scaled.jpg?fit=2560%2C1828&ssl=1",
+    "source": "https://travelandmunchies.com/simple-and-hearty-sudanese-ful-medames-and-homemade-pita/",
+    "publisher": "travelandmunchies.com"
+  },
+  "242": {
+    "url": "photos/242.jpg",
+    "author": "Qusai  Akoud from khartoum, Sudan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aseeda_%26_Mulah_(7418971936).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Aseeda_%26_Mulah_%287418971936%29.jpg/960px-Aseeda_%26_Mulah_%287418971936%29.jpg"
+  },
+  "244": {
+    "url": "https://www.theworldonaplate.co.uk/img/dishes/tanzania/ndizi-nyama-na-nazi.webp",
+    "source": "https://www.theworldonaplate.co.uk/recipes/ndizi-nyama-na-nazi",
+    "publisher": "theworldonaplate.co.uk"
+  },
+  "250": {
+    "url": "https://foreignfork.com/wp-content/uploads/2025/06/Grilled-Halloumi-feature-image.jpg",
+    "source": "https://foreignfork.com/grilled-halloumi/",
+    "publisher": "foreignfork.com"
+  },
+  "254": {
+    "url": "https://tkpe6wrwxmgsladx.public.blob.vercel-storage.com/recipes/milanesa-napolitana-uruguaya.jpg",
+    "source": "https://world.food/recipes/uruguay/milanesa-napolitana-uruguaya",
+    "publisher": "world.food"
+  },
+  "259": {
+    "url": "photos/259.jpg",
+    "author": "Grueslayer",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:FOOD_Doubles_2.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOOD_Doubles_2.jpg/960px-FOOD_Doubles_2.jpg"
+  },
+  "264": {
+    "url": "https://img.povar.ru/main-micro/4b/27/d7/21/moldavskaya_zama-893829.JPG",
+    "source": "https://povar.ru/recipes/moldavskaya_zama-73031.html",
+    "publisher": "povar.ru"
+  },
+  "265": {
+    "url": "https://img.etude.lu/cdn-cgi/image/width%3D1600%2Cquality%3D75%2Cformat%3Dauto/luxembourg-traditional-food-national-dish-explained-en-96cf4b76.jpg",
+    "source": "https://etude.lu/article/luxembourg-traditional-food-national-dish-explained",
+    "publisher": "etude.lu"
+  },
+  "266": {
+    "url": "https://cdn.huopenair.com/huopenair/birkelt/esperienze/gromperekichelcher.jpeg",
+    "source": "https://birkelt.huopenair.com/de/erlebnisse/luxemburger-spezialitaten-und-wo-man-sie-verkosten-kann",
+    "publisher": "birkelt.huopenair.com"
+  },
+  "267": {
+    "url": "https://milli-info.com/public/entertainments/1764735497628410495/1764735497628410495-700.webp",
+    "source": "https://milli-info.com/mixnews/blog/dograma-005d15",
+    "publisher": "milli-info.com"
+  },
+  "268": {
+    "url": "https://admin.fitchiria.com/storage/content_upload/TcHIg7TUIbkRlWWtNzPTdTdQJYZk4jj1vWkziH2X.jpg",
+    "source": "https://fitchiria.com/menu/islekli-dana-kusbasili",
+    "publisher": "fitchiria.com"
+  },
+  "270": {
+    "url": "https://s.lahamag.com/storage/attachments/235/227065_15d81f9ccbce73c2e8c54d2742e9031e.jpeg",
+    "source": "https://www.lahamag.com/article/235419-%D8%A3%D8%B4%D9%87%D8%B1-10-%D8%A3%D9%83%D9%84%D8%A7%D8%AA-%D8%B4%D8%B9%D8%A8%D9%8A%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D8%B0%D9%8A%D8%B0%D8%A9-%D9%84%D8%A7-%D8%A8%D8%AF-%D9%85%D9%86-%D8%AA%D8%AC%D8%B1%D8%A8%D8%AA%D9%87%D8%A7",
+    "publisher": "lahamag.com"
+  },
+  "273": {
+    "url": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/emirati_chicken_and_rice_machboos_or_fogga.jpg",
+    "source": "https://www.snapcalorie.com/recipes/emirati_chicken_and_rice_machboos_or_fogga.html",
+    "publisher": "snapcalorie.com"
+  },
+  "274": {
+    "url": "https://cloudfront-eu-central-1.images.arcpublishing.com/thenational/P5P7OGOWCGAWKUX5Z4A66C3CGM.jpg",
+    "source": "https://www.thenationalnews.com/news/uae/2025/06/06/how-do-emiratis-celebrate-eid-al-adha/",
+    "publisher": "thenationalnews.com"
+  },
+  "275": {
+    "url": "https://www.chefspencil.com/wp-content/uploads/Murabyan.jpg",
+    "source": "https://storage.googleapis.com/drrjexdreicmte/most-famous-food-in-kuwait.html",
+    "publisher": "storage.googleapis.com"
+  },
+  "276": {
+    "author": "Ketone16",
+    "source": "https://commons.wikimedia.org/wiki/File:Armenian_Harisa.JPG",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "photos/276.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Armenian_Harisa.JPG/960px-Armenian_Harisa.JPG"
+  },
+  "281": {
+    "url": "https://tkpe6wrwxmgsladx.public.blob.vercel-storage.com/recipes/matapa-de-camarao.jpg",
+    "source": "https://world.food/recipes/mozambique/matapa-de-camarao",
+    "publisher": "world.food"
+  },
+  "295": {
+    "url": "https://media-cdn.tripadvisor.com/media/photo-s/1c/f8/f2/68/njeguski-steak.jpg",
+    "source": "https://www.kosukavak.com.tr/blog-detay/karadag-yoresel-yemekleri",
+    "publisher": "kosukavak.com.tr"
+  },
+  "298": {
+    "url": "https://www.lifeberrys.com/img/article/jasha-maru-1714196718-lb.jpg",
+    "source": "https://www.lifeberrys.com/holidays/bhutanese-traditional-dishes-216646.html",
+    "publisher": "lifeberrys.com"
+  },
+  "300": {
+    "url": "https://lonumedhu.com/sites/default/files/kukulhu%20garudhiya%20cover.jpg",
+    "source": "https://www.parkhotelgroup.com/explore/travel-blog/maldivian-cuisine-a-culinary-journey-through-local-flavours",
+    "publisher": "parkhotelgroup.com"
+  },
+  "301": {
+    "url": "https://www.sanjanafeasts.co.uk/wp-content/uploads/2019/04/matoke-mash-2.jpg",
+    "source": "https://www.sanjanafeasts.co.uk/2019/04/ugandan-matoke-spicy-green-banana-mash/",
+    "publisher": "sanjanafeasts.co.uk"
+  },
+  "302": {
+    "url": "https://images.ctfassets.net/qzslvo8u2q4l/2OljFFNNsEDtmsMasT0M8E/5d34d747472ea98e27d32e3471e1d6e9/Kampala_food_tour_evening_Ababa_LunchFood__16_.png",
+    "source": "https://achefstour.com/tour/kampala-food-tour-lunch",
+    "publisher": "achefstour.com"
+  },
+  "303": {
+    "url": "https://sadzacooker.com/wp-content/uploads/2023/07/SADZA-AND-STEW-1.jpg",
+    "source": "https://sadzacooker.com/",
+    "publisher": "sadzacooker.com"
+  },
+  "304": {
+    "url": "https://africagorillasafaris.net/wp-content/uploads/2025/02/muriwo-unedovi-peanut-butter-greens-3-8-600x540.jpg",
+    "source": "https://africagorillasafaris.net/10-zimbabwean-dishes-you-simply-have-to-taste/",
+    "publisher": "africagorillasafaris.net"
+  },
+  "308": {
+    "url": "https://www.cuisinedecheznous.net/_next/image/?q=75&url=https%3A%2F%2Fwww.cuisinedecheznous.net%2Fwp-content%2Fuploads%2Fsites%2F7%2F2026%2F02%2F1770651175775-recipe-30369-hd.jpg&w=1920",
+    "source": "https://www.cuisinedecheznous.net/blog/2021/09/01/poisson-grille-avec-des-plantains-frits/",
+    "publisher": "cuisinedecheznous.net"
+  },
+  "310": {
+    "author": "Schellenberg",
+    "source": "https://commons.wikimedia.org/wiki/File:Parmigiana_di_melanzane.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "photos/310.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Parmigiana_di_melanzane.jpg/960px-Parmigiana_di_melanzane.jpg"
+  },
+  "311": {
+    "author": "FotoosVanRobin Photostream",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%B4%85%E7%87%92%E8%82%89_Braised_pork_in_brown_sauce.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "url": "photos/311.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/%E7%B4%85%E7%87%92%E8%82%89_Braised_pork_in_brown_sauce.jpg/960px-%E7%B4%85%E7%87%92%E8%82%89_Braised_pork_in_brown_sauce.jpg"
+  },
+  "312": {
+    "url": "https://cnlkc.com/uploads/2026/02/10/de761b7e5482f22865bf437fc622a0bd.webp",
+    "source": "https://cnlkc.com/content/313750",
+    "publisher": "cnlkc.com"
+  },
+  "316": {
+    "author": "Djenghisz",
+    "source": "https://commons.wikimedia.org/wiki/File:Franse_tarte_tatin.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "photos/316.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Franse_tarte_tatin.jpg/960px-Franse_tarte_tatin.jpg"
+  },
+  "318": {
+    "url": "https://www.sakura.com.tw/Uploads/LifeStyle/f97bb6ee-d814-46b4-80b0-4757d9692e39/_MG_9913.jpg",
+    "source": "https://www.sakura.com.tw/LifeStyle/Content/1169",
+    "publisher": "sakura.com.tw"
+  },
+  "320": {
+    "url": "photos/320.jpg",
+    "author": "Simon Tsu",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cochinita_Pibil_-_Mole_Mole.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Cochinita_Pibil_-_Mole_Mole.jpg/960px-Cochinita_Pibil_-_Mole_Mole.jpg"
+  },
+  "348": {
+    "url": "https://urbanfarmandkitchen.com/wp-content/uploads/2025/06/joojeh-kabob-persian-saffron-kebabs-1.jpg",
+    "source": "https://urbanfarmandkitchen.com/joojeh-kabob-persian-saffron-chicken-kabab-recipe/",
+    "publisher": "urbanfarmandkitchen.com"
+  },
+  "352": {
+    "url": "photos/352.jpg",
+    "author": "Gunawan Kartapranata",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Soto_Ayam_home-made.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Soto_Ayam_home-made.JPG/960px-Soto_Ayam_home-made.JPG"
+  },
+  "353": {
+    "author": "Beiot",
+    "source": "https://commons.wikimedia.org/wiki/File:Sa%C5%82o.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "photos/353.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Sa%C5%82o.JPG/960px-Sa%C5%82o.JPG"
+  },
+  "354": {
+    "url": "https://recipeci.com/storage/2022/03/DSC09393-1024x683.jpeg",
+    "source": "https://recipeci.com/torta-kijev-najsladi-simbol-grada-kijeva-i-ukrajine/29374/",
+    "publisher": "recipeci.com"
+  },
+  "357": {
+    "url": "https://s3.us-east-2.amazonaws.com/pfimg1/013/23/76/23760ba3bdc237c235b59421a70ca4d7_500x500.jpg",
+    "source": "https://www.punchfork.com/recipe/Homemade-Sabich-Israeli-Street-Food-Sandwich-Simply-Recipes",
+    "publisher": "punchfork.com"
+  },
+  "358": {
+    "url": "https://cdn.babamail.co.il/images/recipes_source/d9a64f2c-4455-4b11-ba44-62ede8822c1c.jpg",
+    "source": "https://www.baba-mail.co.il/recipes/recipe.aspx?recipeid=1924",
+    "publisher": "baba-mail.co.il"
+  },
+  "364": {
+    "url": "https://www.mashed.com/img/gallery/what-is-kunafa-and-what-does-it-taste-like/l-intro-1618246273.jpg",
+    "source": "https://www.mashed.com/380359/what-is-kunafa-and-what-does-it-taste-like/",
+    "publisher": "mashed.com"
+  },
+  "368": {
+    "url": "https://image.space.rakuten.co.jp/d/strg/ctrl/9/637cae99b4b47ebd0c91fbc6cc70f8bf99fc811d.16.2.9.2.jpeg",
+    "source": "https://plaza.rakuten.co.jp/compote/diary/201912110000/",
+    "publisher": "plaza.rakuten.co.jp"
+  },
+  "373": {
+    "url": "photos/373.jpg",
+    "author": "Andreas Ivarsson",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toast_skagen.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/08/Toast_skagen.jpg"
+  },
+  "380": {
+    "url": "https://www.sugarmaplefarmhouse.com/app/uploads/2023-03-02_0002-600x600.jpg",
+    "source": "https://www.sugarmaplefarmhouse.com/recipe-for-guinness-irish-stew-with-braised-beef/",
+    "publisher": "sugarmaplefarmhouse.com"
+  },
+  "381": {
+    "url": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/kovurma_shorva_from_uzbekistan.jpg",
+    "source": "https://www.snapcalorie.com/recipes/kovurma_shorva_from_uzbekistan.html",
+    "publisher": "snapcalorie.com"
+  },
+  "382": {
+    "url": "https://www.veryhungrynomads.com/wp-content/uploads/2024/08/very-hungry-nomads-chuchvara-uzbek-canva-1024x768.jpg",
+    "source": "https://www.veryhungrynomads.com/foods-in-uzbekistan/",
+    "publisher": "veryhungrynomads.com"
+  },
+  "383": {
+    "url": "https://buy.am/media/image/6e/71/f6/SW41861.jpg",
+    "source": "https://buy.am/products/kavkazskaya-plennica/pasuts-tolma-kavkazskaya-plennica/sw41861",
+    "publisher": "buy.am"
+  },
+  "391": {
+    "url": "https://cdn.shopify.com/s/files/1/0618/7643/7079/files/Egusi_Soup.png?v=1762426628",
+    "source": "https://www.mamajonesafrica.com/blogs/news/how-to-make-authentic-egusi-soup-step-by-step-recipe",
+    "publisher": "mamajonesafrica.com"
+  },
+  "395": {
+    "url": "photos/395.jpg",
+    "author": "Jason Lam",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:05_Jamaican_Beef_Patty_-_Sybil%27s_Bakery_(4349822967).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/6/6c/05_Jamaican_Beef_Patty_-_Sybil%27s_Bakery_%284349822967%29.jpg"
+  },
+  "397": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5d3b38714d055000014af655/1628758839993-XRQ6CFKNO4ND3VV5FW04/ruisleipa.jpg",
+    "source": "https://www.gurmee.net/blog/finnjavelin-ruisleipa",
+    "publisher": "gurmee.net"
+  },
+  "403": {
+    "url": "https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/recipe_pics_v2/medium/zrcher_geschnetzeltes_zurich_veal_recipe.jpg",
+    "source": "https://www.snapcalorie.com/recipes/zrcher_geschnetzeltes_zurich_veal_recipe.html",
+    "publisher": "snapcalorie.com"
+  },
+  "404": {
+    "url": "https://tastesbetterfromscratch.com/wp-content/uploads/2025/01/Bircher-Muesli25-1-500x500.jpg",
+    "source": "https://tastesbetterfromscratch.com/bircher-muesli/",
+    "publisher": "tastesbetterfromscratch.com"
+  },
+  "405": {
+    "url": "https://balkanyporadnik.pl/images/zaplecze-turystyczne-kuchnia-balkanska.webp",
+    "source": "https://balkanyporadnik.pl/zaplecze-turystyczne/kuchnia-balkanska",
+    "publisher": "balkanyporadnik.pl"
+  },
+  "408": {
+    "author": "Arousing Appetites",
+    "source": "https://commons.wikimedia.org/wiki/File:Gibanica_single_slice_with_full_pie_in_background.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "url": "photos/408.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Gibanica_single_slice_with_full_pie_in_background.jpg/960px-Gibanica_single_slice_with_full_pie_in_background.jpg"
+  },
+  "412": {
+    "url": "https://cache1.24chasa.bg/Images/cache/582/Image_22127582_128_0.jpg",
+    "source": "https://www.mila.bg/Article/22118643",
+    "publisher": "mila.bg"
+  },
+  "414": {
+    "url": "https://www.saveur.com/uploads/2020/01/14/5SEQ5VHXORC2NAXUDTCZCVKRFQ.jpg",
+    "source": "https://www.saveur.com/sri-lankan-fish-curry-recipe/",
+    "publisher": "saveur.com"
+  },
+  "416": {
+    "url": "https://www.theworldonaplate.co.uk/img/dishes/nepal/nepalese-gundruk-ko-jhol.webp",
+    "source": "https://www.theworldonaplate.co.uk/recipes/nepalese-dhido-with-goat-curry",
+    "publisher": "theworldonaplate.co.uk"
+  },
+  "427": {
+    "url": "https://cdn.nur.kz/images/1120/3f5fdbda862c231a.jpeg",
+    "source": "https://www.nur.kz/food/healthy-eating/2199425-beshbarmak-kuyrdak-kumys-uchenyy-ocenil-polezna-li-kazahskaya-nacionalnaya-kuhnya/",
+    "publisher": "nur.kz"
+  },
+  "428": {
+    "url": "https://api.qalam.global/storage/media/1b0b3811-3268-463a-8410-ac4122b1e4aa/lead_img.jpg",
+    "source": "https://qalam.global/kk/articles/zheti-shelpek-tarihy-kz",
+    "publisher": "qalam.global"
+  },
+  "432": {
+    "url": "https://www.unicornsinthekitchen.com/wp-content/uploads/2025/03/kleicha-sq.jpg",
+    "source": "https://www.unicornsinthekitchen.com/kleicha-iraqi-date-cookies/",
+    "publisher": "unicornsinthekitchen.com"
+  },
+  "433": {
+    "url": "https://www.willflyforfood.net/wp-content/uploads/2022/01/tunisian-food-chakchouka.jpg",
+    "source": "https://www.willflyforfood.net/tunisian-food/",
+    "publisher": "willflyforfood.net"
+  },
+  "434": {
+    "url": "https://etunisie.net/assets/food-ojja-DdJhVoIw.webp",
+    "source": "https://etunisie.net/about/food",
+    "publisher": "etunisie.net"
+  },
+  "438": {
+    "url": "https://foodhub.scene7.com/is/image/woolworthsltdprod/2212-barbecued-barramundi-with-green-thai-dressing%3ASquare-1300x1300",
+    "source": "https://www.woolworths.com.au/shop/recipes/barbecued-barramundi-with-green-thai-dressing",
+    "publisher": "woolworths.com.au"
+  },
+  "439": {
+    "url": "https://www.mashed.com/img/gallery/afghan-cookies-are-the-cereal-filled-sweets-you-need-to-try/l-intro-1686768522.jpg",
+    "source": "https://www.mashed.com/1314029/afghan-cereal-cornflakes-filled-cookies/",
+    "publisher": "mashed.com"
+  },
+  "440": {
+    "url": "https://cloudfront-ap-southeast-2.images.arcpublishing.com/nzme/2LEHQOXQG7DKB2DU2Z6T55LOVI.jpg",
+    "source": "https://www.nzherald.co.nz/eatwell/recipes/whitebait-fritters/7RV47Z22HW34DYADVV3BFW2YGU/",
+    "publisher": "nzherald.co.nz"
+  },
+  "442": {
+    "url": "https://www.sidechef.com/recipe/93cf8bfb-1b5f-4089-9f58-8fd92b72f484.jpg?d=1408x1120",
+    "source": "https://www.sidechef.com/recipes/1094/montreal_bagels/",
+    "publisher": "sidechef.com"
+  },
+  "457": {
+    "url": "https://micocinadominicana.com/wp-content/uploads/2019/04/Pollo-Guisado-Smart-Little-Cookie-6.jpg",
+    "source": "https://micocinadominicana.com/comida-dominicana/",
+    "publisher": "micocinadominicana.com"
+  },
+  "464": {
+    "url": "https://www.willflyforfood.net/wp-content/uploads/2021/07/bolivian-food-api-morado.jpg.webp",
+    "source": "https://www.willflyforfood.net/food-in-bolivia/",
+    "publisher": "willflyforfood.net"
+  },
+  "466": {
+    "url": "photos/466.jpg",
+    "author": "Agencia de Noticias ANDES",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SEMANA_SANTA_QUITE%C3%91A_(33169378013).jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/SEMANA_SANTA_QUITE%C3%91A_%2833169378013%29.jpg/960px-SEMANA_SANTA_QUITE%C3%91A_%2833169378013%29.jpg"
+  },
+  "472": {
+    "url": "https://www.latgo.lv/images/skabputra.jpg",
+    "source": "https://www.latgo.lv/hisculture/partika/286-skabputra",
+    "publisher": "latgo.lv"
+  },
+  "475": {
+    "url": "https://bi.im-g.pl/im/6e/af/1e/z32177774IBG%2CDraniki--czyli-placki-ziemniaczane-po-bialorusku.jpg",
+    "source": "https://haps.pl/Haps/7%2C167251%2C32176138%2Cbez-grama-maki-a-trzymaja-sie-idealnie-bialoruskie-placki.html",
+    "publisher": "haps.pl"
+  },
+  "476": {
+    "url": "https://shuba.life/static/content/thumbs/544x544/a/ab/cyuykk---c1x1x50px50p-up--8081fed53205d41817f281f9ef29baba.jpg",
+    "source": "https://shuba.life/recipes/13691-yak-gotuyut-holodnik-v-odesi-golovni-pravila-ta-prostij-recept",
+    "publisher": "shuba.life"
+  },
+  "477": {
+    "url": "https://varimeslaskou.sk/upload/Sedliacke-zemiakove-placky-1.webp",
+    "source": "https://varimeslaskou.sk/sedliacke-zemiakove-placky-syte-jedlo-za-par-drobnych-recept/",
+    "publisher": "varimeslaskou.sk"
+  },
+  "482": {
+    "url": "https://i.lezzet.com.tr/images-xxlarge-recipe/tufahija-4b330af3-61a9-4545-8e99-f64458ae4074.jpg",
+    "source": "https://www.lezzet.com.tr/yemek-tarifleri/tatli-tarifleri/meyveli-tatlilar/tufahija",
+    "publisher": "lezzet.com.tr"
+  },
+  "487": {
+    "url": "https://www.laprensa.hn/binrepository/600x400/0c0/0d0/none/11004/KYQA/mthonduras100916_1__LP998524_MG67210873.jpg",
+    "source": "https://www.laprensa.hn/recetas/irresistibles-sabores-catrachos-LDLP998524",
+    "publisher": "laprensa.hn"
+  },
+  "488": {
+    "url": "https://www.laprensa.hn/binrepository/1351x900/76c0/1200d900/none/11004/TEIP/302388_310743_20211008203151.jpg",
+    "source": "https://www.laprensa.hn/recetas/delicias-tipicas-gastronomia-hondurena-BH2548377",
+    "publisher": "laprensa.hn"
+  },
+  "494": {
+    "author": "Rania al-Bahara",
+    "source": "https://commons.wikimedia.org/wiki/File:%D9%82%D9%84%D8%A7%D9%8A%D8%A9_%D8%A8%D9%86%D8%AF%D9%88%D8%B1%D8%A9.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "url": "photos/494.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/%D9%82%D9%84%D8%A7%D9%8A%D8%A9_%D8%A8%D9%86%D8%AF%D9%88%D8%B1%D8%A9.jpg/960px-%D9%82%D9%84%D8%A7%D9%8A%D8%A9_%D8%A8%D9%86%D8%AF%D9%88%D8%B1%D8%A9.jpg"
+  },
+  "496": {
+    "url": "https://pbs.twimg.com/media/EdULduJXoAQiMvj.jpg",
+    "source": "https://x.com/00PR00/status/1284945879925915648",
+    "publisher": "x.com"
+  },
+  "499": {
+    "url": "https://chitayeb.tv/files/emiratijreesh.jpg",
+    "source": "https://chitayeb.tv/%D9%88%D8%B5%D9%81%D8%A7%D8%AA/%D8%A3%D8%B7%D8%A8%D8%A7%D9%82-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9/%D8%AC%D8%B1%D9%8A%D8%B4-%D8%A7%D9%84%D8%AF%D8%AC%D8%A7%D8%AC/",
+    "publisher": "chitayeb.tv"
+  },
+  "500": {
+    "url": "https://images.squarespace-cdn.com/content/v1/5a977d343c3a5375628aafbd/1546056884807-27T26OCVGE2ERIKPWQZA/IMG_3903.jpg",
+    "source": "https://www.alovelyharvest.com/recipes/2018/12/28/cardamom-rolls-with-medjool-date-filling",
+    "publisher": "alovelyharvest.com"
+  },
+  "504": {
+    "url": "https://1.bp.blogspot.com/-jVQAcD6aT3Y/YBrlEdmMI1I/AAAAAAAAFBQ/JtY4Fyir3IQm-VavY25yAGotm-EKSnwFwCLcBGAsYHQ/w1200-h630-p-k-no-nu/Sudan%2BEggplant%2BSalad.jpg",
+    "source": "https://pandemoniumnoshery.blogspot.com/2021/02/sudanese-salata-aswad.html",
+    "publisher": "pandemoniumnoshery.blogspot.com"
+  },
+  "505": {
+    "url": "https://gbc-cdn-public-media.azureedge.net/img75693.768x512.jpg",
+    "source": "https://www.greatbritishchefs.com/recipes/tanzanian-fish-curry-recipe",
+    "publisher": "greatbritishchefs.com"
+  },
+  "508": {
+    "url": "https://www.nkosiagro.com/cdn/shop/articles/hf_20260503_144653_b8797d65-83c9-47ff-a9d3-d74335a7c3a0.png?v=1777819842&width=1200",
+    "source": "https://www.nkosiagro.com/en/blogs/culture-africaine/recette-koki-camerounais",
+    "publisher": "nkosiagro.com"
+  },
+  "510": {
+    "url": "https://frixospersonalchefing.com/wp-content/uploads/2019/06/IMG_7912-min.jpg",
+    "source": "https://frixospersonalchefing.com/2019/07/08/koupepia-dolma-stuffed-grape-leaves/",
+    "publisher": "frixospersonalchefing.com"
+  },
+  "511": {
+    "url": "https://assets.sbs.com.au/dims4/default/760fa85/2147483647/strip/true/crop/5578x3138%2B0%2B2227/resize/1280x720%21/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Ffood%2Fpublic%2Flampuki_pie.jpg",
+    "source": "https://www.sbs.com.au/food/article/food-with-love-from-malta-the-caper-of-the-mediterranean/6hnccq6gs",
+    "publisher": "sbs.com.au"
+  },
+  "515": {
+    "url": "https://moldovenii.md/resources/files/images/carneporc/kuhnyacrama155.jpg",
+    "source": "https://moldovenii.md/ru/section/54/content/1319",
+    "publisher": "moldovenii.md"
+  },
+  "518": {
+    "url": "https://storage.ghost.io/c/c3/a6/c3a66635-73fd-4349-a382-8bf5c41013f8/content/images/2025/03/scale_1200-1.jpeg",
+    "source": "https://economist.kg/exclusive/2025/03/20/bieshbarmak-plov-boorsoki-vo-skolko-oboidutsia-kyrghyzstantsam-ghlavnyie-bliuda-na-nooruz/",
+    "publisher": "economist.kg"
+  },
+  "519": {
+    "url": "https://asiaplustj.info/sites/default/files/articles/310409/1.jpg",
+    "source": "https://old.asiaplustj.info/ru/news/30/20250405/vkusnie-i-neobichnie-retsepti-zhidkih-blyud-tadzhikistana",
+    "publisher": "old.asiaplustj.info"
+  },
+  "523": {
+    "url": "https://www.atravel.blog/content/images/recipes/ashak.webp",
+    "source": "https://www.atravel.blog/post/ashak-recipe",
+    "publisher": "atravel.blog"
   }
 }
