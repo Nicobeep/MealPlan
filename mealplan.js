@@ -309,7 +309,7 @@ function editor(index=-1){
 }
 function settings(){
   return `<section class="panel pad"><h2>MealPlan V2.1</h2><p>${recipes.length} recipes · 24 original · 501 from <a href="https://theunitools.com/en/data" target="_blank" rel="noopener">UniTools</a> (CC BY-SA 4.0).</p>
-    <p class="muted">Photos retain their individual licenses.</p></section>
+    <p class="muted">Photos retain their individual licenses. App by <a href="https://nicobeep.github.io/nicolecheng/" target="_blank" rel="author noopener noreferrer" style="color:inherit">Nicole Cheng</a>.</p></section>
     <section class="panel pad"><h2>Saved data</h2><p>Data stays in this browser. Today’s meals reset when you reopen the app on a new day.</p>
     ${action('Reset saved data','clearData()','danger full')}</section>`
 }
